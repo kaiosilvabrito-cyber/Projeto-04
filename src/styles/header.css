@@ -1,0 +1,72 @@
+/* 
+   CABEÇALHO (HEADER)
+*/
+
+.header {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid #e2e8f0;
+    padding: var(--spacing-md) 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: var(--transition-normal);
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.header__logo svg {
+    width: 32px;
+    height: 32px;
+}
+
+.header__list {
+    display: flex;
+    gap: var(--spacing-xl);
+}
+
+.header__link {
+    font-weight: 500;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    position: relative;
+}
+
+.header__link:hover {
+    color: var(--primary-color);
+}
+
+.header__link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: var(--transition-fast);
+}
+
+.header__link:hover::after {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .header__nav {
+        display: none;
+    }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InovaTech - Liderando a Transformação Digital">
+    <title>InovaTech | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="src/styles/variables.css">
+    <link rel="stylesheet" href="src/styles/main.css">
+    <link rel="stylesheet" href="src/styles/components.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/hero.css">
+    <link rel="stylesheet" href="src/styles/services.css">
+    <link rel="stylesheet" href="src/styles/footer.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo"><i data-lucide="rocket"></i><span>InovaTech</span></div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="index.html" class="header__link">Início</a></li>
+                    <li><a href="pages/servicos.html" class="header__link">Serviços</a></li>
+                    <li><a href="pages/portfolio.html" class="header__link">Portfólio</a></li>
+                    <li><a href="pages/sobre.html" class="header__link">Sobre</a></li>
+                    <li><a href="pages/contato.html" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">O Futuro do seu <span class="text--gradient">Negócio Digital</span></h1>
+                    <p class="hero__description">Transformamos ideias complexas em experiências digitais de alto impacto. Qualidade técnica unida a um design de classe mundial.</p>
+                    <div class="hero__actions">
+                        <a href="pages/contato.html" class="btn btn--primary">Começar Agora <i data-lucide="arrow-right"></i></a>
+                        <a href="pages/portfolio.html" class="btn btn--secondary">Ver Portfólio</a>
+                    </div>
+                </div>
+                <div class="hero__image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1352&q=80" alt="Tecnologia" class="hero__image">
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="services__container">
+                <div class="services__header">
+                    <h2>Por que escolher a InovaTech?</h2>
+                    <p class="text--muted">Nossos diferenciais estratégicos para o seu sucesso.</p>
+                </div>
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon"><i data-lucide="award"></i></div>
+                        <h3>Qualidade Premium</h3>
+                        <p>Entregamos soluções que seguem os mais altos padrões de design e engenharia do mercado.</p>
+                        <a href="pages/sobre.html" class="service-card__link">Nossa História</a>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon"><i data-lucide="trending-up"></i></div>
+                        <h3>Resultados Reais</h3>
+                        <p>Nosso foco não é apenas beleza, mas sim gerar conversão e crescimento para o seu negócio.</p>
+                        <a href="pages/portfolio.html" class="service-card__link">Ver Projetos</a>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon"><i data-lucide="headphones"></i></div>
+                        <h3>Suporte Contínuo</h3>
+                        <p>Acompanhamos seu projeto após o lançamento para garantir que ele continue evoluindo.</p>
+                        <a href="pages/contato.html" class="service-card__link">Fale Conosco</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container"><p>&copy; 2026 InovaTech Soluções. Liderando a inovação.</p></div>
+    </footer>
+    <script src="src/scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento Web | InovaTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../src/styles/variables.css">
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <link rel="stylesheet" href="../src/styles/header.css">
+    <link rel="stylesheet" href="../src/styles/footer.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo"><i data-lucide="rocket"></i><span>InovaTech</span></div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="../index.html" class="header__link">Início</a></li>
+                    <li><a href="servicos.html" class="header__link">Serviços</a></li>
+                    <li><a href="portfolio.html" class="header__link">Portfólio</a></li>
+                    <li><a href="sobre.html" class="header__link">Sobre</a></li>
+                    <li><a href="contato.html" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding: 80px 0; min-height: 80vh;">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 0 20px;">
+            <a href="servicos.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary-color); text-decoration: none; font-weight: 600; margin-bottom: 30px;"><i data-lucide="arrow-left"></i> Voltar para Serviços</a>
+            <h1 class="text--gradient" style="font-size: 3rem; margin-bottom: 20px;">Desenvolvimento Web</h1>
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 30px;">
+                Construímos a espinha dorsal digital da sua empresa. Nosso desenvolvimento é focado em performance, segurança e escalabilidade.
+            </p>
+            <h2 style="margin-top: 40px;">Nossa Stack Tecnológica:</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px;">
+                <div style="padding: 20px; border: 1px solid #eee; border-radius: var(--radius-md);">
+                    <h4 style="color: var(--primary-color);">Frontend</h4>
+                    <p>React.js, Next.js, TypeScript e Tailwind CSS para interfaces ultra-rápidas.</p>
+                </div>
+                <div style="padding: 20px; border: 1px solid #eee; border-radius: var(--radius-md);">
+                    <h4 style="color: var(--primary-color);">Backend</h4>
+                    <p>Node.js, Python e bancos de dados robustos (PostgreSQL, MongoDB).</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container"><p>&copy; 2026 InovaTech Soluções. Código de alta performance.</p></div>
+    </footer>
+    <script src="../src/scripts/main.js"></script>
+</body>
+</html>

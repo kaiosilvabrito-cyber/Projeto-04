@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | InovaTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../src/styles/variables.css">
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <link rel="stylesheet" href="../src/styles/components.css">
+    <link rel="stylesheet" href="../src/styles/header.css">
+    <link rel="stylesheet" href="../src/styles/footer.css">
+    <style>
+        .contact-form { background: white; padding: 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); max-width: 600px; margin: 0 auto; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: var(--radius-md); font-family: inherit; }
+        .form-group textarea { height: 150px; resize: vertical; }
+        #form-status { margin-top: 20px; padding: 15px; border-radius: var(--radius-md); display: none; text-align: center; font-weight: 500; }
+        #form-status.success { display: block; background: #d4edda; color: #155724; }
+        #form-status.error { display: block; background: #f8d7da; color: #721c24; }
+        .back-home { display: inline-flex; align-items: center; gap: 8px; color: var(--primary-color); text-decoration: none; font-weight: 600; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo"><i data-lucide="rocket"></i><span>InovaTech</span></div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="../index.html" class="header__link">Início</a></li>
+                    <li><a href="servicos.html" class="header__link">Serviços</a></li>
+                    <li><a href="portfolio.html" class="header__link">Portfólio</a></li>
+                    <li><a href="sobre.html" class="header__link">Sobre</a></li>
+                    <li><a href="contato.html" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding: 80px 0; background-color: var(--bg-main); min-height: 80vh;">
+        <div class="container">
+            <a href="../index.html" class="back-home"><i data-lucide="arrow-left"></i> Voltar para o Início</a>
+            <div style="text-align: center; margin-bottom: 50px;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 10px;">Fale Conosco</h1>
+                <p style="color: var(--text-muted);">Estamos prontos para tirar sua ideia do papel.</p>
+            </div>
+            
+            <form id="my-form" action="https://formspree.io/f/xzdlednz" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" name="name" id="nome" placeholder="Seu nome aqui" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail Corporativo</label>
+                    <input type="email" name="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Como podemos ajudar?</label>
+                    <textarea name="message" id="mensagem" placeholder="Descreva seu projeto..." required></textarea>
+                </div>
+                <button id="my-form-button" type="submit" class="btn btn--primary" style="width: 100%;">Enviar Mensagem</button>
+                <p id="form-status"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container"><p>&copy; 2026 InovaTech Soluções. Vamos conversar!</p></div>
+    </footer>
+
+    <script src="../src/scripts/contato.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

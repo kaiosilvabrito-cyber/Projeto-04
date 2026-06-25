@@ -1,0 +1,28 @@
+/* 
+   FOOTER
+*/
+
+.footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: var(--spacing-2xl) 0;
+    margin-top: var(--spacing-2xl);
+}
+
+.footer__container {
+    text-align: center;
+}
+
+.footer__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: var(--spacing-md);
+}
+
+.footer__text {
+    font-size: 0.875rem;
+}

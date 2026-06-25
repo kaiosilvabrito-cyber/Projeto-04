@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | InovaTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../src/styles/variables.css">
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <link rel="stylesheet" href="../src/styles/components.css">
+    <link rel="stylesheet" href="../src/styles/header.css">
+    <link rel="stylesheet" href="../src/styles/footer.css">
+    <style>
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 50px; }
+        .project-card { background: white; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: transform 0.3s ease; }
+        .project-card:hover { transform: translateY(-10px); }
+        .project-image { width: 100%; height: 200px; object-fit: cover; }
+        .project-info { padding: 25px; }
+        .project-tag { display: inline-block; padding: 4px 12px; background: var(--bg-main); color: var(--primary-color); border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 10px; }
+        .back-home { display: inline-flex; align-items: center; gap: 8px; color: var(--primary-color); text-decoration: none; font-weight: 600; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo"><i data-lucide="rocket"></i><span>InovaTech</span></div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="../index.html" class="header__link">Início</a></li>
+                    <li><a href="servicos.html" class="header__link">Serviços</a></li>
+                    <li><a href="portfolio.html" class="header__link">Portfólio</a></li>
+                    <li><a href="sobre.html" class="header__link">Sobre</a></li>
+                    <li><a href="contato.html" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding: 80px 0; min-height: 80vh;">
+        <div class="container">
+            <a href="../index.html" class="back-home"><i data-lucide="arrow-left"></i> Voltar para o Início</a>
+            <div style="text-align: center;">
+                <h1 class="text--gradient" style="font-size: 3rem;">Nosso Portfólio</h1>
+                <p class="text--muted">Projetos reais que transformaram negócios e encantaram usuários.</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80" alt="E-commerce" class="project-image">
+                    <div class="project-info">
+                        <span class="project-tag">E-commerce</span>
+                        <h3>Lumina Store</h3>
+                        <p class="text--muted">Plataforma de vendas de luxo com checkout em 1 clique e performance otimizada.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Dashboard" class="project-image">
+                    <div class="project-info">
+                        <span class="project-tag">Fintech</span>
+                        <h3>NexData Dashboard</h3>
+                        <p class="text--muted">Sistema de análise de dados financeiros em tempo real com visualização avançada.</p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Health App" class="project-image">
+                    <div class="project-info">
+                        <span class="project-tag">Saúde</span>
+                        <h3>VitaApp</h3>
+                        <p class="text--muted">Aplicativo mobile para monitoramento de saúde preventiva e agendamento médico.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container"><p>&copy; 2026 InovaTech Soluções. Qualidade comprovada.</p></div>
+    </footer>
+    <script src="../src/scripts/main.js"></script>
+</body>
+</html>

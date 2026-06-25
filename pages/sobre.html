@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História | InovaTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../src/styles/variables.css">
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <link rel="stylesheet" href="../src/styles/header.css">
+    <link rel="stylesheet" href="../src/styles/footer.css">
+    <style>
+        .about-hero { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; padding: 100px 0; text-align: center; }
+        .about-content { max-width: 900px; margin: -50px auto 0; background: white; padding: 50px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); position: relative; }
+        .story-section { margin-bottom: 40px; line-height: 1.8; color: var(--text-muted); }
+        .story-section h2 { color: var(--text-main); margin-bottom: 20px; }
+        .back-button { display: inline-flex; align-items: center; gap: 8px; color: var(--primary-color); text-decoration: none; font-weight: 600; margin-bottom: 30px; transition: transform 0.2s; }
+        .back-button:hover { transform: translateX(-5px); }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo"><i data-lucide="rocket"></i><span>InovaTech</span></div>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li><a href="../index.html" class="header__link">Início</a></li>
+                    <li><a href="servicos.html" class="header__link">Serviços</a></li>
+                    <li><a href="portfolio.html" class="header__link">Portfólio</a></li>
+                    <li><a href="sobre.html" class="header__link">Sobre</a></li>
+                    <li><a href="contato.html" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1 style="font-size: 3.5rem;">Inovação que Transforma</h1>
+            <p>Conheça a jornada por trás da tecnologia que move o seu negócio.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="about-content">
+            <a href="../index.html" class="back-button"><i data-lucide="arrow-left"></i> Voltar para o Início</a>
+            
+            <article class="story-section">
+                <h2>O Início de um Sonho Digital</h2>
+                <p>Tudo começou em uma pequena garagem em 2020. Enquanto o mundo enfrentava desafios sem precedentes, três jovens desenvolvedores viram uma oportunidade: ajudar empresas a migrarem para o digital de forma ética, rápida e humana. A InovaTech não nasceu de um plano de negócios frio, mas de uma necessidade real de conectar pessoas através da tecnologia.</p>
+                <p>Nos primeiros meses, trabalhamos em projetos que muitos consideravam "impossíveis" para uma equipe tão pequena. Desenvolvemos sistemas de logística complexos e interfaces que mudaram a forma como usuários interagiam com o e-commerce local. Nossa paixão pelo código limpo e pelo design centrado no usuário logo nos destacou no mercado.</p>
+            </article>
+
+            <article class="story-section">
+                <h2>Nossa Missão e Visão</h2>
+                <p>Nossa missão é clara: democratizar a tecnologia de ponta. Acreditamos que a inovação não deve ser um privilégio apenas das grandes corporações. Cada linha de código que escrevemos visa empoderar o empreendedor, otimizar o tempo das equipes e criar experiências memoráveis para os clientes finais.</p>
+                <p>Vislumbramos um futuro onde a tecnologia seja invisível e onipresente, servindo como uma extensão natural da criatividade humana. Na InovaTech, não apenas acompanhamos as tendências; nós as moldamos, garantindo que nossos parceiros estejam sempre um passo à frente da concorrência.</p>
+            </article>
+
+            <article class="story-section">
+                <h2>Por que a InovaTech?</h2>
+                <p>O que nos diferencia não é apenas o que fazemos, mas como fazemos. Adotamos a metodologia Agile em sua essência, garantindo transparência total e entregas constantes. Nosso time é composto por mentes inquietas que nunca se contentam com o "bom o suficiente". Para nós, a excelência é o ponto de partida, não o destino final.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container"><p>&copy; 2026 InovaTech Soluções. Construindo o futuro com você.</p></div>
+    </footer>
+    <script src="../src/scripts/main.js"></script>
+</body>
+</html>
